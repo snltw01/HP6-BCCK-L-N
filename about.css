@@ -1,0 +1,373 @@
+.header{
+            position: relative;
+        }
+        .menu{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: inline-block;
+            padding-left: 80px;
+            vertical-align: middle;
+            position: absolute;
+        }
+        a:hover{
+            background-color: #3fff7f;
+            color: #029935;
+        }
+        menu:hover{
+            background-color: #3fff7f;
+            color: #029935;
+        } 
+        li{
+            display: inline-block;
+            margin-left: 15px;
+            margin-right: 15px;
+        }
+        .logo{
+            display: inline-block;
+            vertical-align: middle;
+            padding-left: 25px;
+        }
+        
+        .menu a{
+            text-decoration: none;
+            color: black;
+            line-height: 56px;
+            height: 56px;
+            display: inline-block;
+        }
+        .dropdown{
+            position: relative;
+        }
+        .drop-menu{
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            z-index: 100;
+            min-width: 350px;
+            background: #fff;
+            box-shadow: 0 6px 24px rgba(0, 0, 0.10)
+        }
+        .dropdown:hover > .drop-menu{
+            display: block;
+        }
+        .drop-menu li{
+            display: block;
+        }
+        .drop-menu li a{
+            display: block;
+            color: black;
+            background: none;
+        }
+        .body{
+            position: relative;
+        }
+        #header{
+            border: 1px solid black;
+            min-height: 50px;
+            text-align: center;
+            background-color: rgb(222, 222, 222);
+            padding-top: 35px;
+        }
+        #menu{
+            /* text-align: center; */
+            margin-top: 20px;
+            /* background-color: rgb(234, 234, 234); */
+            padding-top: 35px;
+            border-radius: 19px;
+            /* background-color: white; */
+            padding: 2px;
+            margin-bottom: 20px;
+        }
+
+        #left-content, #main-content, #right-content{
+            font-size: 18px;
+            /* border: 1px solid black; */
+            min-height: 350px;
+            margin-top: 20px;
+            float: left;
+            width: 15%;
+            /* text-align: center; */
+            /* background-color: rgb(244, 244, 244); */
+            font-size: 20px;
+        }
+        #right-content{
+            margin-left: 2%;
+        }
+        #main-content{
+            width: 63.6%;
+            margin-left: 2%;
+            padding: 10px;   
+        }
+
+
+        #footer{
+            min-height: 50px;
+            text-align: center;
+            background-color: rgb(215, 215, 215);
+            clear: both;
+            margin-top: 75px;
+            padding-top: 35px;
+            text-align: center;
+
+        }
+        .classes{
+            border: 0px solid black;
+            border-radius: 12px;
+            margin: 7px;
+            background-color: rgb(255, 255, 255);
+        }
+        .h-classes{
+            color: rgb(0, 159, 159);
+            padding-left: 25px;
+        }
+        .contact{
+            border: 0px solid black;
+            border-radius: 12px;
+            background-color: white;
+            margin: 7px;
+            padding-left: 25px;
+            line-height: 23px;
+        }
+        .h-contact{
+            color: rgb(0, 159, 159);
+        }
+        .Sale{
+            border: 0px solid black;
+            border-radius: 12px;
+            background-color: white;
+            padding: 7px;
+            margin: 7px;
+        }
+        .h-sale{
+            color: rgb(0, 159, 159);
+        }
+        .news{
+            border: 0px solid black;
+            border-radius: 12px;
+            background-color: white;
+            padding: 8px;
+            margin: 7px;
+        }
+        .h-news{
+            color: rgb(0, 159, 159);
+        }
+        #sp1{
+            color: rgb(255, 228, 109);
+            font-size: 50px;
+        }
+        #sp2{
+            color: rgb(0, 231, 104);
+            font-size: 50px;
+        }
+        #sp3{
+            color:  rgb(255, 228, 109);
+            font-size: 50px;
+        }
+        #sp4{
+            font-size: 15px;
+            color: white;
+        }
+        .p{
+            font-size: 30px;
+        }
+        .button-about{
+            width: 275px;
+            height: 75px;
+            border-radius: 19px;
+            background-color: rgb(31,183,149);
+            color: white;
+            font-size: 30px;
+        }
+        .about{
+            /* border: 1px solid rgb(0, 0, 0) ; */
+            border-radius: 19px;
+            background-color: white;
+            padding: 10px;
+            float: left;
+            width: 48%;
+        }
+        .IMG_A{
+            margin-top: 60px;
+            /* width: 725px; */
+            width: 48%;
+        }
+        .what{
+            /* border: 1px solid black; */
+            background-color: white;
+            padding: 10px;
+            border-radius: 19px;
+            margin: 10px 0px;
+        }
+        .target{
+            /* border: 1px solid black; */
+            border-radius: 19px;
+            padding: 10px;
+            background-color: white;
+            float: left;
+            width: 46%;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+        .sight{
+            float: left;
+            /* border: 1px solid black; */
+            border-radius: 19px;
+            background-color: white;
+            width: 47%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .clear{
+            clear: both;
+        }
+        .aply{
+            /* border: 1px solid black; */
+            border-radius: 19px;
+            background-color: white;
+            padding-left: 10px;
+            margin-bottom: 10px;
+        }
+        .COST{
+            /* border: 1px solid black; */
+            border-radius: 19px;
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .C-p1{
+            border: 1px solid rgb(91, 91, 91);
+            border-radius: 19px;
+            background-color: white;
+            padding: 10px;
+            float: left;
+            margin-bottom: 10px;
+            width: 47%;
+            margin-right: 10px;
+            box-shadow: 2px 2px rgb(102,102,102);
+        }
+        .C-p2{
+            border: 1px solid rgb(91, 91, 91);
+            border-radius: 19px;
+            background-color: white;
+            padding: 10px;
+            float: left;
+            margin-bottom: 10px;
+            width: 46%;
+            box-shadow: 2px 2px rgb(102, 102, 102);
+        }
+        .Time{
+            /* border: 1px solid black; */
+            /* border-left: 10px solid #00c241;  */
+            border-radius: 19px;
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .S-STEM{
+            text-align: center;
+            /* border: 1px solid black; */
+            border-radius: 19px;
+            background-color: rgb(227, 255, 245);
+            padding: 10px;
+            box-shadow: 2px 2px rgb(172, 214, 199);
+        }
+        .S-STEM button{
+            background-color: #1FB795;
+            color: white;
+            border-radius: 19px;
+            width: 200px;
+            height: 75px;
+            font-size: 26px;
+        }
+        .S-STEM button:hover{
+            cursor: pointer;
+        }
+        .infom{
+            float: left;
+            width: 48%;
+        }
+        .left-img{
+            float: left;
+            width: 48%;
+            margin-left: 5px;
+        }
+        .logo_top{
+            /* border: 1px solid black; */
+            border-radius: 19px;
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .logo_top1{
+            border: 1px solid grey;
+            padding: 5px;
+            margin-left: 65px;
+            border-radius: 19px;
+        }
+        .F-P1{
+            float: left;
+            width: 33%;
+            background-color: rgb(215,215,215);
+        }
+        .F-P2{
+            float: left;
+            width: 33%;
+            line-height: 35px;
+            background-color: rgb(215,215,215);
+        }
+        .F-P3{
+            float: left;
+            width: 33%;
+            line-height: 40px;
+            background-color: rgb(215,215,215);
+        }
+        .not{
+            color: rgb(0, 157, 185);
+            font-size: 20px;
+        }
+        .FPBT{
+            width: 300px;
+            height: 50px;
+            border-radius: 19px;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        .footer{
+            background-color: rgb(215,215,215);
+            padding-bottom: 10px;
+        }
+        .p{
+            /* border: 1px solid black; */
+            /* border-radius: 5px; */
+            /* background-color: rgb(0, 0, 0); */
+            width: 450px;
+            padding: 10px;
+            font-size: 25px;
+            margin: 10px;
+            line-height: 30px;
+            margin-bottom: 20px ;
+            list-style-image: url('https://teky.edu.vn/assets/web-public/images/icons/icon12-list-primary.svg');
+        }
+        .list{
+            margin-left: 0px;
+        }
+        .chia{
+            font-size: 30px;
+        }
+        .h-p{
+           border-left: 10px solid #00c241; 
+           padding-left: 3px;
+        }
+        .left-img img{
+            width: 600px;
+        }
+        .pT{
+            border-left: 10px solid #00c241;
+            padding-left: 5px;
+        }
+        .button-about:hover{
+            cursor: pointer;
+        }
